@@ -173,12 +173,14 @@ Tasks:
 - [x] Run Pytest successfully.
 - [x] Configure Ruff.
 - [x] Configure Mypy.
-- [ ] Create GitHub Actions CI.
-- [ ] Commit and push project foundation.
-- [ ] Open first Pull Request.
-- [ ] Verify CI on GitHub.
+- [x] Create GitHub Actions CI.
+- [x] Commit and push project foundation.
+- [x] Open first Pull Request.
+- [x] Verify CI on GitHub.
 
-**Current status:** Core local setup and tests completed. CI is the next task.
+**Current status:** Completed on 2026-12-31. The foundation was merged into `main` through Pull Request #1.
+
+**Workshop guide:** [Phase 0 instructor guide](phase-0-project-foundation-instructor-guide.md)
 
 ### Phase 1 — LLM Provider Layer
 
@@ -295,17 +297,19 @@ Expected result: Repeatable evaluation of quality, reliability, and performance.
 **Goal:** Integrate AI into the software development lifecycle.
 
 Tasks:
-- [ ] Implement GitHub Actions CI.
-- [ ] Configure automated linting.
-- [ ] Configure automated type checking.
-- [ ] Configure automated tests.
-- [ ] Add coverage reporting.
+- [x] Implement GitHub Actions CI.
+- [x] Configure automated linting.
+- [x] Configure automated type checking.
+- [x] Configure automated tests.
+- [x] Add coverage reporting.
 - [ ] Implement a separate AI Code Review workflow.
 - [ ] Integrate GitHub Pull Request context.
 - [ ] Use an LLM to analyze code changes.
 - [ ] Generate review findings.
 - [ ] Publish findings as PR comments.
 - [ ] Keep human approval as the final decision.
+
+The CI quality gates were delivered early, in Phase 0. The AI Code Review workflow remains.
 
 Important architectural distinction:
 
@@ -389,12 +393,16 @@ multi-agent-orchestration-lab/
 │   └── evaluations/
 │
 ├── docs/
+│   ├── master-plan.md
+│   ├── phase-0-project-foundation-instructor-guide.md
 │   ├── architecture.md
 │   ├── learning-roadmap.md
 │   └── decisions/
 │
 ├── .env.example
 ├── .gitignore
+├── AGENTS.md
+├── CLAUDE.md
 ├── pyproject.toml
 ├── Dockerfile
 └── README.md
@@ -493,15 +501,22 @@ Suggested conversation topics:
 - Two unit tests implemented and passing.
 - Ruff linting passed.
 - Ruff formatting applied.
+- Mypy strict type checking passed.
+- GitHub Actions CI configured and passing.
+- Pull Request #1 merged into `main`.
+- Phase 0 instructor guide added.
+- Agent instructions added in `AGENTS.md`.
 
 **Next immediate tasks:**
-1. Create `.github/workflows/ci.yml`.
-2. Run CI-equivalent checks locally.
-3. Create initial Git commit.
-4. Push bootstrap branch.
-5. Open and validate first Pull Request.
+1. Create the `feature/llm-provider-layer` branch.
+2. Design the provider configuration and common interface.
+3. Add `.env.example` with placeholder variable names.
+4. Implement the Groq integration first, with unit tests that mock the model.
+5. Add the Gemini and Ollama integrations.
 
-**Current milestone:** Phase 0 — Project Foundation.
+**Last completed milestone:** Phase 0 — Project Foundation (2026-12-31).
+
+**Current milestone:** Phase 1 — LLM Provider Layer.
 
 ---
 
