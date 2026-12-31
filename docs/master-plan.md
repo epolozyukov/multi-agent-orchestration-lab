@@ -401,8 +401,6 @@ multi-agent-orchestration-lab/
 │
 ├── .env.example
 ├── .gitignore
-├── AGENTS.md
-├── CLAUDE.md
 ├── pyproject.toml
 ├── Dockerfile
 └── README.md
@@ -505,7 +503,6 @@ Suggested conversation topics:
 - GitHub Actions CI configured and passing.
 - Pull Request #1 merged into `main`.
 - Phase 0 instructor guide added.
-- Agent instructions added in `AGENTS.md`.
 
 **Next immediate tasks:**
 1. Create the `feature/llm-provider-layer` branch.
