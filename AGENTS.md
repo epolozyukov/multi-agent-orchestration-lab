@@ -55,11 +55,9 @@ The goal is understanding, not only working code.
 
 ## Git workflow
 
-- Use the user's personal Gmail GitHub account for this repository, not a work
-  account. `gh auth status` lists usernames, not emails: the right account is
-  the one that owns this repository, shown in `git remote -v`. If another
-  account is active, change it with `gh auth switch --user <repository-owner>`
-  and leave it active afterwards.
+- Use the GitHub account `epolozyukov` for this repository. Check it with
+  `gh auth status` before pushing. If another account is active, run
+  `gh auth switch --user epolozyukov` and leave it active afterwards.
 - Never commit, push or merge directly to `main`.
 - Before changing any file, create a branch from an up-to-date `main`, such as
   `feature/llm-provider-layer`.
